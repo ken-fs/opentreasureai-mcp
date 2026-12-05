@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.opentreasureai/catalog",
   "title": "Open Treasure",
-  "description": "Read-only catalog of Open Treasure's live AI video, image, and text models (Wan 3.0, Seedance 2.0/2.5, Nano Banana 2, GPT Image 2.5, DeepSeek V4), tool pages, credit cost estimator, and pricing.",
+  "description": "Read-only catalog of Open Treasure AI video, image & text models, credit estimator, and pricing.",
   "version": "1.0.0",
   "websiteUrl": "https://opentreasureai.com",
   "repository": {
