@@ -1,8 +1,8 @@
-# Open Treasure MCP server
+# OpenTreasure MCP server
 
-Read-only MCP server for [Open Treasure](https://opentreasureai.com/), a multi-model AI video, image, and text workspace with upfront credit pricing, non-expiring credit packs, and automatic failed-run refunds.
+Read-only MCP server for [OpenTreasure](https://opentreasureai.com/), a multi-model AI video, image, and text workspace with upfront credit pricing, non-expiring credit packs, and automatic failed-run refunds.
 
-Ask your AI assistant things like "how many credits does a 5-second Wan 3.0 or Seedance 2.0 video cost on Open Treasure?" or "which live AI image models support 4K?" and it can look up exact live specs and prices here instead of guessing.
+Ask your AI assistant things like "how many credits does a 5-second Wan 3.0 or Seedance 2.0 video cost on OpenTreasure?" or "which live AI image models support 4K?" and it can look up exact live specs and prices here instead of guessing.
 
 - Endpoint: `https://opentreasureai.com/mcp` (Streamable HTTP)
 - No API key, no sign-in
@@ -14,8 +14,8 @@ Listed in the official MCP Registry as `com.opentreasureai/catalog`.
 
 | Tool | What it returns | Arguments |
 |---|---|---|
-| `list_models` | Live AI video (Wan 3.0, Seedance 2.0, Seedance 2.5), image (Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
-| `search_tools` | Search Open Treasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
+| `list_models` | Live AI video (HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
+| `search_tools` | Search OpenTreasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
 | `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `wan-3-0`, `seedance-2-5`, `nano-banana-2`). | `slug` |
 | `estimate_cost` | Exact upfront credit cost and approximate USD price for a video, image, or text model at a given resolution and duration. | `model`, `resolution`, `duration` |
 | `get_pricing` | Free signup credits (100 credits), non-expiring credit packs, monthly/yearly plans (365-day rollover), and refund guarantees. | none |
@@ -64,9 +64,51 @@ curl -s https://opentreasureai.com/mcp \
 
 The same catalog is also available as plain JSON at `https://opentreasureai.com/api/v1/catalog`, and discovery metadata at `https://opentreasureai.com/mcp/server-card` and `https://opentreasureai.com/.well-known/ai-catalog.json`.
 
+## Prompts we tested
+
+These are prompts we ran ourselves on [HappyWan](https://opentreasureai.com/happywan) and [HappyWan Prime](https://opentreasureai.com/happywan-prime): one prompt, one run, 45 seconds, sound included, no editing. Each one is written the same way, which is what keeps a long clip on track: say it is one continuous shot, then give the model a beat for every 8 to 12 seconds, and finish with the sounds you want.
+
+Three of them are below. All seven, with run times, are in [PROMPTS.md](PROMPTS.md).
+
+### Midnight street race
+
+[![Midnight street race, a 45-second HappyWan clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.jpg)](https://opentreasureai.com/happywan)
+
+HappyWan · 720p · 16:9 · 45 s with sound · one run, not edited · took about 37 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.mp4)
+
+```text
+One continuous 45-second shot, no cuts, cinematic action. Midnight in a rain-soaked downtown, neon signs reflecting on wet asphalt. 0-8s: two cars idle side by side at a red light, a matte black sports car and an electric blue muscle car, engines revving, a girl in a leather jacket raises her arms between them. 8-18s: she drops her arms, tires scream and both cars launch, the camera chases low behind them as they weave through traffic, spray and sparks flying. 18-30s: they blast into a long tunnel, orange lights streaking overhead, the black car downshifts and pulls alongside, the driver glances over and grins. 30-38s: police sirens wail behind them, red and blue lights flood the tunnel exit as both cars drift sideways around a hairpin onto a bridge. 38-45s: the black car crosses a finish line painted on the bridge first, a crowd on the sidewalk erupts, and the camera rises into a wide shot of the glowing city skyline. Sound: roaring engines, screeching tires, turbo whistle, sirens, pounding electronic music, cheering crowd.
+```
+
+[Run this prompt on HappyWan](https://opentreasureai.com/happywan)
+
+### Christmas puppy
+
+[![Christmas puppy, a 45-second HappyWan Prime clip](https://opentreasureai.com/showcase-v3/happywan-prime-45s-christmas-puppy.jpg)](https://opentreasureai.com/happywan-prime)
+
+HappyWan Prime · 720p · 9:16 · 45 s with sound · one run, not edited · took about 9 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-prime-45s-christmas-puppy.mp4)
+
+```text
+One continuous 45-second vertical shot, no cuts. Christmas morning in a cozy American living room, a decorated tree with warm fairy lights, snow falling outside the window. 0-10s: two kids in matching red pajamas run down the stairs and slide to a stop in front of the tree, gasping. 10-22s: their dad sets down a big box with a red bow; the box wobbles and a tiny bark comes from inside. 22-34s: the girl lifts the lid and a golden retriever puppy pops its head out, she screams "A puppy!" and her brother covers his mouth, both of them tearing up with joy. 34-45s: the puppy licks their faces as they hug it on the rug, mom laughs behind the camera, and the camera slowly pulls back to show the whole family by the glowing tree. Sound: kids laughing, puppy barks, crackling fireplace, soft Christmas music.
+```
+
+[Run this prompt on HappyWan Prime](https://opentreasureai.com/happywan-prime)
+
+### Night market
+
+[![Night market, a 45-second HappyWan Prime clip](https://opentreasureai.com/showcase-v3/happywan-prime-45s-night-market.jpg)](https://opentreasureai.com/happywan-prime)
+
+HappyWan Prime · 720p · 9:16 · 45 s with sound · one run, not edited · took about 10 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-prime-45s-night-market.mp4)
+
+```text
+One continuous 45-second vertical shot, no cuts. A busy night market, warm string lights and steam everywhere. 0-10s: handheld camera weaves through the crowd toward a small food stall, sizzling sounds getting louder. 10-22s: the cook, a cheerful middle-aged man in a white apron, slaps dough onto a hot griddle, flips a scallion pancake high into the air and catches it, the crowd cheers. 22-34s: he cracks an egg onto it, brushes on sauce, folds it with quick hands and slides it into a paper bag, smiling at the camera: "Careful, it's hot!". 34-45s: a hand takes the bag, takes a big bite, the crust crackles, and the camera pulls back as the stall glows in the middle of the moving crowd. Sound: griddle sizzle, crowd chatter, cheering, light street music.
+```
+
+[Run this prompt on HappyWan Prime](https://opentreasureai.com/happywan-prime)
+
 ## About this repo
 
-The MCP server runs on opentreasureai.com itself; this repository only holds the documentation and `server.json` metadata.
+The MCP server runs on opentreasureai.com itself; this repository only holds the documentation, the `server.json` metadata, and the prompts we tested.
 
 ## License
 
