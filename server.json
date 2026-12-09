@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.opentreasureai/catalog",
-  "title": "Open Treasure",
-  "description": "Read-only catalog of Open Treasure AI video, image & text models, credit estimator, and pricing.",
-  "version": "1.0.0",
+  "title": "OpenTreasure",
+  "description": "Read-only catalog of OpenTreasure AI video, image & text models, credit estimator, and pricing.",
+  "version": "1.0.1",
   "websiteUrl": "https://opentreasureai.com",
   "repository": {
     "url": "https://github.com/ken-fs/opentreasureai-mcp",
