@@ -64,11 +64,15 @@ curl -s https://opentreasureai.com/mcp \
 
 The same catalog is also available as plain JSON at `https://opentreasureai.com/api/v1/catalog`, and discovery metadata at `https://opentreasureai.com/mcp/server-card` and `https://opentreasureai.com/.well-known/ai-catalog.json`.
 
-## Prompts we tested
+## HappyWan prompts and templates
 
-These are prompts we ran ourselves on [HappyWan](https://opentreasureai.com/happywan) and [HappyWan Prime](https://opentreasureai.com/happywan-prime): one prompt, one run, 45 seconds, sound included, no editing. Each one is written the same way, which is what keeps a long clip on track: say it is one continuous shot, then give the model a beat for every 8 to 12 seconds, and finish with the sounds you want.
+Prompt templates for [HappyWan](https://opentreasureai.com/happywan) and [HappyWan Prime](https://opentreasureai.com/happywan-prime), with the real prompts they come from, are in **[happywan-prompts.md](happywan-prompts.md)**:
 
-Three of them are below. All seven, with run times, are in [PROMPTS.md](PROMPTS.md).
+- 5-second templates for text to video, start from a photo, and two reference photos (`@Image1`, `@Image2`), each with tested examples
+- four 45-second one-take templates (story, chase, food, pet)
+- the seven 45-second prompts we ran ourselves: one prompt, one run, sound included, no editing
+
+Three of the 45-second ones:
 
 ### Midnight street race
 
@@ -108,7 +112,7 @@ One continuous 45-second vertical shot, no cuts. A busy night market, warm strin
 
 ## About this repo
 
-The MCP server runs on opentreasureai.com itself; this repository only holds the documentation, the `server.json` metadata, and the prompts we tested.
+The MCP server runs on opentreasureai.com itself; this repository only holds the documentation, the `server.json` metadata, and the HappyWan prompts we tested.
 
 ## License
 
