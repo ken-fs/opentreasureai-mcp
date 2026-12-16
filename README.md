@@ -14,11 +14,11 @@ Listed in the official MCP Registry as `com.opentreasureai/catalog`.
 
 | Tool | What it returns | Arguments |
 |---|---|---|
-| `list_models` | Live AI video (HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
+| `list_models` | Live AI video (HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 3, Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
 | `search_tools` | Search OpenTreasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
 | `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `wan-3-0`, `seedance-2-5`, `nano-banana-2`). | `slug` |
 | `estimate_cost` | Exact upfront credit cost and approximate USD price for a video, image, or text model at a given resolution and duration. | `model`, `resolution`, `duration` |
-| `get_pricing` | Free signup credits (100 credits), non-expiring credit packs, monthly/yearly plans (365-day rollover), and refund guarantees. | none |
+| `get_pricing` | Free signup credits (100 credits), non-expiring credit packs ($1.99 First Top-Up, $4.99 Mini, $9.99 Starter+), monthly/yearly plans (365-day rollover), and refund guarantees. | none |
 
 ## Connect
 
@@ -109,6 +109,11 @@ One continuous 45-second vertical shot, no cuts. A busy night market, warm strin
 ```
 
 [Run this prompt on HappyWan Prime](https://opentreasureai.com/happywan-prime)
+
+## Latest guides & viral templates (Dec 2026)
+
+- Model guides & head-to-head benchmarks: [What Is PixVerse V7?](https://opentreasureai.com/blog/what-is-pixverse-v7) · [PixVerse V7 vs Seedance 2.5 vs HappyWan](https://opentreasureai.com/blog/pixverse-v7-vs-seedance-2-5-vs-happywan) · [What Is Kling 4.5?](https://opentreasureai.com/blog/what-is-kling-4-5) · [HappyWan vs Wan 3.0 vs Seedance 2.5](https://opentreasureai.com/blog/happywan-vs-wan-3-0-vs-seedance-2-5)
+- Holiday & New Year full-length 720p viral video templates (each includes **2 free 9:16 keyframe previews at 0 credits** powered by OpenAI GPT Image before paying): [Leaving My Old Self in 2026](https://opentreasureai.com/leaving-my-old-self-in-2026), [B&W Christmas Lights Portrait](https://opentreasureai.com/bw-christmas-lights-portrait), [3D Pixar Snow Globe Video](https://opentreasureai.com/pixar-snow-globe-video), [Elf on the Shelf Moving](https://opentreasureai.com/elf-on-the-shelf-moving), [Goodbye 2026 Hello 2027](https://opentreasureai.com/goodbye-2026-hello-2027)
 
 ## About this repo
 
