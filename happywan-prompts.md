@@ -6,7 +6,7 @@ Replace everything in `[brackets]`. The same templates work on both models: Happ
 
 - [5-second templates](#5-second-templates): text to video, start from a photo, two reference photos
 - [45-second one-take templates](#45-second-one-take-templates): story, chase, food, pet
-- [The seven tested 45-second prompts](#the-seven-tested-45-second-prompts)
+- [The six tested 45-second prompts](#the-six-tested-45-second-prompts)
 
 ## 5-second templates
 
@@ -117,7 +117,7 @@ One continuous 45-second shot, no cuts, cinematic action. [Place, weather, light
 Sound: [engines or footsteps], [the threat], [the crowd], no music / [music style].
 ```
 
-Based on: Midnight street race, Cliff road chase.
+Based on: Cliff road chase.
 
 ### Food or making something, vertical (9:16)
 
@@ -145,19 +145,7 @@ Sound: [paws, paper, laughter], [soft music].
 
 Based on: Christmas puppy.
 
-## The seven tested 45-second prompts
-
-### Midnight street race
-
-[![Midnight street race, a 45-second HappyWan clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.jpg)](https://opentreasureai.com/happywan)
-
-HappyWan · 720p · 16:9 · 45 s with sound · one run, not edited · took about 37 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.mp4)
-
-```text
-One continuous 45-second shot, no cuts, cinematic action. Midnight in a rain-soaked downtown, neon signs reflecting on wet asphalt. 0-8s: two cars idle side by side at a red light, a matte black sports car and an electric blue muscle car, engines revving, a girl in a leather jacket raises her arms between them. 8-18s: she drops her arms, tires scream and both cars launch, the camera chases low behind them as they weave through traffic, spray and sparks flying. 18-30s: they blast into a long tunnel, orange lights streaking overhead, the black car downshifts and pulls alongside, the driver glances over and grins. 30-38s: police sirens wail behind them, red and blue lights flood the tunnel exit as both cars drift sideways around a hairpin onto a bridge. 38-45s: the black car crosses a finish line painted on the bridge first, a crowd on the sidewalk erupts, and the camera rises into a wide shot of the glowing city skyline. Sound: roaring engines, screeching tires, turbo whistle, sirens, pounding electronic music, cheering crowd.
-```
-
-[Run this prompt on HappyWan](https://opentreasureai.com/happywan)
+## The six tested 45-second prompts
 
 ### Cliff road chase
 
@@ -233,6 +221,8 @@ One continuous 45-second shot, no cuts. Early morning in a small seaside town. 0
 
 ## Try them
 
-Open [HappyWan](https://opentreasureai.com/happywan) or [HappyWan Prime](https://opentreasureai.com/happywan-prime), paste a prompt and pick the length. New accounts get 100 free credits. A 5-second HappyWan clip is 70 credits at 480p and 140 at 720p (HappyWan Prime: 105 and 210); longer clips cost more, and the price is on the button before anything is made.
+Open [HappyWan](https://opentreasureai.com/happywan) or [HappyWan Prime](https://opentreasureai.com/happywan-prime), paste a prompt and pick the length. New Google accounts get 200 free credits (enough to test a 5-second 720p HappyWan clip at 140 credits or 480p at 70 credits; HappyWan Prime is 105 at 480p and 210 at 720p). Longer clips cost more, and the exact credit price is shown on the button before anything is made.
+
+Also see [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) for side-by-side commercial benchmarks (updated 2026-12-24).
 
 Prompts and templates are free to copy and change (MIT, same as the rest of this repo).

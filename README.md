@@ -14,11 +14,11 @@ Listed in the official MCP Registry as `com.opentreasureai/catalog`.
 
 | Tool | What it returns | Arguments |
 |---|---|---|
-| `list_models` | Live AI video (HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 3, Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
+| `list_models` | Live AI video (Seedance 2.6, Seedance 2.6 Flash, Kling 4.5, PixVerse V7, HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 3, Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
 | `search_tools` | Search OpenTreasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
-| `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `wan-3-0`, `seedance-2-5`, `nano-banana-2`). | `slug` |
+| `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `kling-4-5`, `seedance-2-6`, `happywan`, `nano-banana-3`). | `slug` |
 | `estimate_cost` | Exact upfront credit cost and approximate USD price for a video, image, or text model at a given resolution and duration. | `model`, `resolution`, `duration` |
-| `get_pricing` | Free signup credits (100 credits), non-expiring credit packs ($1.99 First Top-Up, $4.99 Mini, $9.99 Starter+), monthly/yearly plans (365-day rollover), and refund guarantees. | none |
+| `get_pricing` | Free signup credits (200 credits via Google sign-in), monthly/yearly plans (Plus $9.99/1,100, Pro $24.99/3,600, Studio $49.99/7,500 with 365-day rollover), non-expiring credit packs ($1.99 First Top-Up, $4.99 Mini, Starter $12.99/1,200, Creator $29.99/3,200, Studio $69.99/7,200), and refund guarantees. | none |
 
 ## Connect
 
@@ -70,18 +70,18 @@ Prompt templates for [HappyWan](https://opentreasureai.com/happywan) and [HappyW
 
 - 5-second templates for text to video, start from a photo, and two reference photos (`@Image1`, `@Image2`), each with tested examples
 - four 45-second one-take templates (story, chase, food, pet)
-- the seven 45-second prompts we ran ourselves: one prompt, one run, sound included, no editing
+- six tested 45-second prompts we ran ourselves (verified live on OpenTreasure as of 2026-12-24): one prompt, one run, sound included, no editing
 
 Three of the 45-second ones:
 
-### Midnight street race
+### Snow day
 
-[![Midnight street race, a 45-second HappyWan clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.jpg)](https://opentreasureai.com/happywan)
+[![Snow day, a 45-second HappyWan clip](https://opentreasureai.com/showcase-v3/happywan-45s-snow-day.jpg)](https://opentreasureai.com/happywan)
 
-HappyWan · 720p · 16:9 · 45 s with sound · one run, not edited · took about 37 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-45s-street-race.mp4)
+HappyWan · 720p · 16:9 · 45 s with sound · one run, not edited · took about 38 minutes · [watch the clip](https://opentreasureai.com/showcase-v3/happywan-45s-snow-day.mp4)
 
 ```text
-One continuous 45-second shot, no cuts, cinematic action. Midnight in a rain-soaked downtown, neon signs reflecting on wet asphalt. 0-8s: two cars idle side by side at a red light, a matte black sports car and an electric blue muscle car, engines revving, a girl in a leather jacket raises her arms between them. 8-18s: she drops her arms, tires scream and both cars launch, the camera chases low behind them as they weave through traffic, spray and sparks flying. 18-30s: they blast into a long tunnel, orange lights streaking overhead, the black car downshifts and pulls alongside, the driver glances over and grins. 30-38s: police sirens wail behind them, red and blue lights flood the tunnel exit as both cars drift sideways around a hairpin onto a bridge. 38-45s: the black car crosses a finish line painted on the bridge first, a crowd on the sidewalk erupts, and the camera rises into a wide shot of the glowing city skyline. Sound: roaring engines, screeching tires, turbo whistle, sirens, pounding electronic music, cheering crowd.
+One continuous 45-second shot, no cuts. A snow day in a small New England town, fresh snow on every roof. 0-10s: the camera follows two kids in bright winter coats racing a red sled down a hill, snow spraying, both screaming with joy. 10-22s: at the bottom their dad ambushes them with a snowball, they fight back and he falls backwards into a snowbank, laughing. 22-34s: the three of them build a snowman together, the little girl pushes in a carrot nose and shouts "He's perfect!". 34-45s: they stomp into a warm wooden house, mom hands out mugs of hot cocoa with marshmallows by a crackling fireplace, and the camera slowly pulls back through the frosty window as snow keeps falling. Sound: crunching snow, kids laughing, wind, fireplace crackle, soft acoustic music.
 ```
 
 [Run this prompt on HappyWan](https://opentreasureai.com/happywan)
@@ -110,9 +110,9 @@ One continuous 45-second vertical shot, no cuts. A busy night market, warm strin
 
 [Run this prompt on HappyWan Prime](https://opentreasureai.com/happywan-prime)
 
-## Latest guides & viral templates (Dec 2026)
+## Latest guides & viral templates (updated 2026-12-24)
 
-- Model guides & head-to-head benchmarks: [What Is PixVerse V7?](https://opentreasureai.com/blog/what-is-pixverse-v7) · [PixVerse V7 vs Seedance 2.5 vs HappyWan](https://opentreasureai.com/blog/pixverse-v7-vs-seedance-2-5-vs-happywan) · [What Is Kling 4.5?](https://opentreasureai.com/blog/what-is-kling-4-5) · [HappyWan vs Wan 3.0 vs Seedance 2.5](https://opentreasureai.com/blog/happywan-vs-wan-3-0-vs-seedance-2-5)
+- Live model pages & head-to-head benchmarks: [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) · [Kling 4.5](https://opentreasureai.com/kling-4-5) · [What Is PixVerse V7?](https://opentreasureai.com/blog/what-is-pixverse-v7) · [PixVerse V7 vs Seedance 2.5 vs HappyWan](https://opentreasureai.com/blog/pixverse-v7-vs-seedance-2-5-vs-happywan) · [What Is Kling 4.5?](https://opentreasureai.com/blog/what-is-kling-4-5) · [HappyWan vs Wan 3.0 vs Seedance 2.5](https://opentreasureai.com/blog/happywan-vs-wan-3-0-vs-seedance-2-5)
 - Holiday & New Year full-length 720p viral video templates (each includes **2 free 9:16 keyframe previews at 0 credits** powered by OpenAI GPT Image before paying): [Leaving My Old Self in 2026](https://opentreasureai.com/leaving-my-old-self-in-2026), [B&W Christmas Lights Portrait](https://opentreasureai.com/bw-christmas-lights-portrait), [3D Pixar Snow Globe Video](https://opentreasureai.com/pixar-snow-globe-video), [Elf on the Shelf Moving](https://opentreasureai.com/elf-on-the-shelf-moving), [Goodbye 2026 Hello 2027](https://opentreasureai.com/goodbye-2026-hello-2027)
 
 ## About this repo
