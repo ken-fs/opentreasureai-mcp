@@ -18,7 +18,7 @@ Listed in the official MCP Registry as `com.opentreasureai/catalog`.
 | `search_tools` | Search OpenTreasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
 | `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `kling-4-5`, `seedance-2-6`, `happywan`, `nano-banana-3`). | `slug` |
 | `estimate_cost` | Exact upfront credit cost and approximate USD price for a video, image, or text model at a given resolution and duration. | `model`, `resolution`, `duration` |
-| `get_pricing` | Free signup credits (200 credits via Google sign-in), monthly/yearly plans (Plus $9.99/1,100, Pro $24.99/3,600, Studio $49.99/7,500 with 365-day rollover), non-expiring credit packs ($1.99 First Top-Up, $4.99 Mini, Starter $12.99/1,200, Creator $29.99/3,200, Studio $69.99/7,200), and refund guarantees. | none |
+| `get_pricing` | Free signup credits (30 free AI image credits via Google sign-in — 3× 2K images at 10 cr or 2× Pro at 15 cr; image generation from 8–20 cr), video generation starting from the one-time $1.99 First Top-Up (250 credits), monthly/yearly plans (Plus $9.99/1,100, Pro $24.99/3,600, Studio $49.99/7,500 with 365-day rollover), non-expiring credit packs ($1.99 First Top-Up, $4.99 Mini, Starter $12.99/1,200, Creator $29.99/3,200, Studio $69.99/7,200), and refund guarantees. | none |
 
 ## Connect
 
@@ -110,10 +110,11 @@ One continuous 45-second vertical shot, no cuts. A busy night market, warm strin
 
 [Run this prompt on HappyWan Prime](https://opentreasureai.com/happywan-prime)
 
-## Latest guides & viral templates (updated 2026-12-24)
+## Latest guides & viral templates (updated 2026-12-29)
 
-- Live model pages & head-to-head benchmarks: [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) · [Kling 4.5](https://opentreasureai.com/kling-4-5) · [What Is PixVerse V7?](https://opentreasureai.com/blog/what-is-pixverse-v7) · [PixVerse V7 vs Seedance 2.5 vs HappyWan](https://opentreasureai.com/blog/pixverse-v7-vs-seedance-2-5-vs-happywan) · [What Is Kling 4.5?](https://opentreasureai.com/blog/what-is-kling-4-5) · [HappyWan vs Wan 3.0 vs Seedance 2.5](https://opentreasureai.com/blog/happywan-vs-wan-3-0-vs-seedance-2-5)
-- Holiday & New Year full-length 720p viral video templates (each includes **2 free 9:16 keyframe previews at 0 credits** powered by OpenAI GPT Image before paying): [Leaving My Old Self in 2026](https://opentreasureai.com/leaving-my-old-self-in-2026), [B&W Christmas Lights Portrait](https://opentreasureai.com/bw-christmas-lights-portrait), [3D Pixar Snow Globe Video](https://opentreasureai.com/pixar-snow-globe-video), [Elf on the Shelf Moving](https://opentreasureai.com/elf-on-the-shelf-moving), [Goodbye 2026 Hello 2027](https://opentreasureai.com/goodbye-2026-hello-2027)
+- Live model pages & head-to-head benchmarks: [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) · [Seedance 2.6 Prompts](https://opentreasureai.com/blog/seedance-2-6-prompts) · [New Year 2027 Guide](https://opentreasureai.com/new-year-2027) · [Kling 4.5](https://opentreasureai.com/kling-4-5) · [What Is PixVerse V7?](https://opentreasureai.com/blog/what-is-pixverse-v7) · [PixVerse V7 vs Seedance 2.5 vs HappyWan](https://opentreasureai.com/blog/pixverse-v7-vs-seedance-2-5-vs-happywan) · [What Is Kling 4.5?](https://opentreasureai.com/blog/what-is-kling-4-5) · [HappyWan vs Wan 3.0 vs Seedance 2.5](https://opentreasureai.com/blog/happywan-vs-wan-3-0-vs-seedance-2-5)
+- Image generation starts at **8–10 credits** (Nano Banana 3 from 8 cr, Nano Banana 2 & GPT Image 2.5 Medium at 10 cr, Nano Banana Pro at 15 cr, GPT Image 2.5 High at 20 cr) — new Google accounts start with **30 free AI image credits** (up to 3 free 2K images, no card required). Video generation starts from the one-time **$1.99 First Top-Up (250 credits)** with no subscription.
+- Holiday & New Year full-length 720p viral video templates (each includes **2 free 9:16 keyframe previews at 0 credits** powered by OpenAI GPT Image before paying): [Leaving My Old Self in 2026](https://opentreasureai.com/leaving-my-old-self-in-2026), [Goodbye 2026 Hello 2027](https://opentreasureai.com/goodbye-2026-hello-2027), [B&W Christmas Lights Portrait](https://opentreasureai.com/bw-christmas-lights-portrait), [3D Pixar Snow Globe Video](https://opentreasureai.com/pixar-snow-globe-video), [Elf on the Shelf Moving](https://opentreasureai.com/elf-on-the-shelf-moving)
 
 ## About this repo
 

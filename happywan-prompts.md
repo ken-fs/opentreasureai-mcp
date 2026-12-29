@@ -221,8 +221,8 @@ One continuous 45-second shot, no cuts. Early morning in a small seaside town. 0
 
 ## Try them
 
-Open [HappyWan](https://opentreasureai.com/happywan) or [HappyWan Prime](https://opentreasureai.com/happywan-prime), paste a prompt and pick the length. New Google accounts get 200 free credits (enough to test a 5-second 720p HappyWan clip at 140 credits or 480p at 70 credits; HappyWan Prime is 105 at 480p and 210 at 720p). Longer clips cost more, and the exact credit price is shown on the button before anything is made.
+Open [HappyWan](https://opentreasureai.com/happywan) or [HappyWan Prime](https://opentreasureai.com/happywan-prime), paste a prompt and pick the length. Video generation starts from our one-time **$1.99 First Top-Up (250 credits)** with no subscription (covers three 5-second 480p HappyWan clips at 70 credits each, or a 5-second 720p clip at 140 credits; HappyWan Prime is 105 at 480p and 210 at 720p). New Google accounts also get **30 free AI image credits** (up to 3 free 2K keyframes at 10 credits each) to lock your starting look before animating. Longer clips cost more, and the exact credit price is shown on the button before anything is made.
 
-Also see [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) for side-by-side commercial benchmarks (updated 2026-12-24).
+Also see [Seedance 2.6 vs Kling 4.5 vs HappyWan](https://opentreasureai.com/seedance-2-6-vs-kling-4-5-vs-happywan) for side-by-side commercial benchmarks (updated 2026-12-29).
 
 Prompts and templates are free to copy and change (MIT, same as the rest of this repo).
