@@ -1,6 +1,6 @@
 # OpenTreasure MCP server
 
-Read-only MCP server for [OpenTreasure](https://opentreasureai.com/), a multi-model AI video, image, and text workspace with upfront credit pricing, non-expiring credit packs, and automatic failed-run refunds.
+Read-only MCP server for [OpenTreasure](https://opentreasureai.com/), a multi-model AI video, image, audio, and text workspace with upfront credit pricing, non-expiring credit packs, and automatic failed-run refunds.
 
 Ask your AI assistant things like "how many credits does a 5-second Wan 3.0 or Seedance 2.0 video cost on OpenTreasure?" or "which live AI image models support 4K?" and it can look up exact live specs and prices here instead of guessing.
 
@@ -14,7 +14,7 @@ Listed in the official MCP Registry as `com.opentreasureai/catalog`.
 
 | Tool | What it returns | Arguments |
 |---|---|---|
-| `list_models` | Live AI video (Seedance 2.6, Seedance 2.6 Flash, Kling 4.5, PixVerse V7, HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.0, MAGI-2, MiniMax H3 Max), image (Nano Banana 3, Nano Banana 2, Nano Banana Pro, GPT Image 2.5), text (DeepSeek V4.1 Flash, V4 Pro), and audio roadmap models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
+| `list_models` | Live AI video (Seedance 2.6, Seedance 2.6 Flash, Kling 4.5, PixVerse V7, HappyWan, HappyWan Prime, Wan 3.0, Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0 Mini, MAGI-2.5, MAGI-2, MiniMax H3 Max), image (Nano Banana 3, Nano Banana 2, Nano Banana Pro, GPT Image 2.5), audio (Suno v6.1, ElevenLabs v4 Turbo, Sound Effects v2), and text (DeepSeek V4.1 Flash, V4 Pro) models with specs and starting credits. | `category` (optional: `video`, `image`, `text`, `audio`) |
 | `search_tools` | Search OpenTreasure tool and model pages by keyword or category. | `query`, `category`, `limit`, `offset` |
 | `get_tool` | Full details, workflow steps, FAQs, and related links for one page by slug or URL (e.g. `kling-4-5`, `seedance-2-6`, `happywan`, `nano-banana-3`). | `slug` |
 | `estimate_cost` | Exact upfront credit cost and approximate USD price for a video, image, or text model at a given resolution and duration. | `model`, `resolution`, `duration` |
